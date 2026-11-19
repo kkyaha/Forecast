@@ -51,3 +51,7 @@ repro/**/pytorch_models/
 # Báo cáo tiểu luận (LaTeX) — chỉ giữ trên máy, không đưa lên repo
 docs/mau-latex-tieu-luan/
 docs/mau-latex-tieu-luan.zip
+
+# Kết quả Kaggle lớn (checkpoint .pt) - không đưa lên git
+chbmit_gru_results.zip
+*.pt
