@@ -138,6 +138,16 @@ def main():
 
     # 1. Teacher (một teacher cho mỗi bệnh nhân và lõi, seed 0)
     ckpt = os.path.join(a.out, f"teacher_P{a.patient}_{a.core}.pt")
+    t_key = (a.patient, a.core, "teacher", "0")
+    if not os.path.exists(ckpt) and t_key in done:
+        # có dòng teacher nhưng mất checkpoint (vd. chỉ nạp lại CSV) -> train lại và thay dòng cũ, không ghi trùng
+        print(f"[BN {a.patient} | {a.core}] mất checkpoint teacher -> train lại, bỏ dòng teacher cũ trong CSV")
+        rows = [r for r in csv.DictReader(open(csv_f))
+                if (r["patient"], r["core"], r["stage"], r["trial"]) != t_key]
+        with open(csv_f, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=["patient", "core", "stage", "trial", "auc"])
+            w.writeheader(); w.writerows(rows)
+        done.discard(t_key)
     if not os.path.exists(ckpt):
         Xtr, ytr, Xte, yte = load(a.patient, "teacher")
         set_seed(0)
