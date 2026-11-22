@@ -1,0 +1,60 @@
+Loading cachedir-teacher/ictal_1.hickle ...
+Loading cachedir-teacher/interictal_1.hickle ...
+Total 6 seizures, last 2 is used for testing.
+length of each interical segment 340
+  [test teacher] lớp {0: 680, 1: 6} | giá trị khác nhau: softmax 686, logit 686 | AUC softmax 0.6522 -> logit 0.6522 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | lstm] teacher  trial 0: AUC = 0.6522
+Loading cachedir-student/ictal_1.hickle ...
+Loading cachedir-student/interictal_1.hickle ...
+Total 7 seizures, last 2 is used for testing.
+length of each interical segment 291
+  [test baseline 0] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 618, logit 692 | AUC softmax 0.9968 -> logit 0.9968 | tỉ lệ dự đoán lớp 1: 0.189
+[BN 1 | lstm] baseline trial 0: AUC = 0.9968
+  [test fgl 0] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 697, logit 697 | AUC softmax 0.9342 -> logit 0.9342 | tỉ lệ dự đoán lớp 1: 0.349
+[BN 1 | lstm] fgl      trial 0: AUC = 0.9342
+  [test baseline 1] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 224, logit 690 | AUC softmax 0.9066 -> logit 0.9068 | tỉ lệ dự đoán lớp 1: 0.997
+[BN 1 | lstm] baseline trial 1: AUC = 0.9068
+  [test fgl 1] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 72, logit 111 | AUC softmax 0.2347 -> logit 0.2434 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | lstm] fgl      trial 1: AUC = 0.2434
+  [test baseline 2] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 573, logit 701 | AUC softmax 0.9319 -> logit 0.9319 | tỉ lệ dự đoán lớp 1: 1.000
+[BN 1 | lstm] baseline trial 2: AUC = 0.9319
+  [test fgl 2] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 683, logit 697 | AUC softmax 0.9807 -> logit 0.9807 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | lstm] fgl      trial 2: AUC = 0.9807
+  [test baseline 3] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 696, logit 702 | AUC softmax 0.9966 -> logit 0.9966 | tỉ lệ dự đoán lớp 1: 0.135
+[BN 1 | lstm] baseline trial 3: AUC = 0.9966
+  [test fgl 3] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 702, logit 702 | AUC softmax 0.9085 -> logit 0.9085 | tỉ lệ dự đoán lớp 1: 0.219
+[BN 1 | lstm] fgl      trial 3: AUC = 0.9085
+  [test baseline 4] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 540, logit 697 | AUC softmax 0.8759 -> logit 0.8759 | tỉ lệ dự đoán lớp 1: 1.000
+[BN 1 | lstm] baseline trial 4: AUC = 0.8759
+  [test fgl 4] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 184, logit 251 | AUC softmax 0.8238 -> logit 0.8240 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | lstm] fgl      trial 4: AUC = 0.8240
+Loading cachedir-teacher/ictal_1.hickle ...
+Loading cachedir-teacher/interictal_1.hickle ...
+Total 6 seizures, last 2 is used for testing.
+length of each interical segment 340
+  [test teacher] lớp {0: 680, 1: 6} | giá trị khác nhau: softmax 686, logit 686 | AUC softmax 0.8336 -> logit 0.8336 | tỉ lệ dự đoán lớp 1: 0.038
+[BN 1 | gru] teacher  trial 0: AUC = 0.8336
+Loading cachedir-student/ictal_1.hickle ...
+Loading cachedir-student/interictal_1.hickle ...
+Total 7 seizures, last 2 is used for testing.
+length of each interical segment 291
+  [test baseline 0] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 688, logit 702 | AUC softmax 0.5527 -> logit 0.5527 | tỉ lệ dự đoán lớp 1: 1.000
+[BN 1 | gru] baseline trial 0: AUC = 0.5527
+  [test fgl 0] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 674, logit 684 | AUC softmax 0.4916 -> logit 0.4916 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | gru] fgl      trial 0: AUC = 0.4916
+  [test baseline 1] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 692, logit 702 | AUC softmax 0.4793 -> logit 0.4793 | tỉ lệ dự đoán lớp 1: 1.000
+[BN 1 | gru] baseline trial 1: AUC = 0.4793
+  [test fgl 1] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 669, logit 700 | AUC softmax 0.5291 -> logit 0.5291 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | gru] fgl      trial 1: AUC = 0.5291
+  [test baseline 2] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 438, logit 693 | AUC softmax 0.5703 -> logit 0.5702 | tỉ lệ dự đoán lớp 1: 1.000
+[BN 1 | gru] baseline trial 2: AUC = 0.5702
+  [test fgl 2] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 696, logit 702 | AUC softmax 0.4466 -> logit 0.4466 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | gru] fgl      trial 2: AUC = 0.4466
+  [test baseline 3] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 684, logit 702 | AUC softmax 0.4787 -> logit 0.4787 | tỉ lệ dự đoán lớp 1: 1.000
+[BN 1 | gru] baseline trial 3: AUC = 0.4787
+  [test fgl 3] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 538, logit 628 | AUC softmax 0.6151 -> logit 0.6150 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | gru] fgl      trial 3: AUC = 0.6150
+  [test baseline 4] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 679, logit 702 | AUC softmax 0.7737 -> logit 0.7737 | tỉ lệ dự đoán lớp 1: 0.994
+[BN 1 | gru] baseline trial 4: AUC = 0.7737
+  [test fgl 4] lớp {0: 582, 1: 120} | giá trị khác nhau: softmax 694, logit 699 | AUC softmax 0.5265 -> logit 0.5265 | tỉ lệ dự đoán lớp 1: 0.000
+[BN 1 | gru] fgl      trial 4: AUC = 0.5265

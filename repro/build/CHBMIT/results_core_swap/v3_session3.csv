@@ -1,0 +1,12 @@
+patient,core,stage,trial,auc,shuffle
+3,rnn,teacher,0,1.0,1
+3,rnn,baseline,0,0.994697,1
+3,rnn,fgl,0,0.975208,1
+3,rnn,baseline,1,0.993835,1
+3,rnn,fgl,1,0.909659,1
+3,rnn,baseline,2,0.975758,1
+3,rnn,fgl,2,0.941354,1
+3,rnn,baseline,3,0.981866,1
+3,rnn,fgl,3,0.954422,1
+3,rnn,baseline,4,0.991032,1
+3,rnn,fgl,4,0.962888,1

@@ -55,3 +55,7 @@ docs/mau-latex-tieu-luan.zip
 # Kết quả Kaggle lớn (checkpoint .pt) - không đưa lên git
 chbmit_gru_results.zip
 *.pt
+
+# Kết quả thí nghiệm đổi lõi LSTM/GRU trên CHB-MIT (CSV + log nhỏ) - giữ trong git
+!repro/build/CHBMIT/results_core_swap/
+!repro/build/CHBMIT/results_core_swap/*.csv
