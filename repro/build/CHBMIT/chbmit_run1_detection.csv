@@ -1,0 +1,4 @@
+patient,auc,n_trials,source
+1,0.6451,3,repro/docs/EXPERIMENT_LOG.md (Lan chay 6, TB 3 lan)
+3,0.9067,1,repro/docs/EXPERIMENT_LOG.md (Lan chay 7)
+5,0.9911,1,repro/docs/EXPERIMENT_LOG.md (Lan chay 7)

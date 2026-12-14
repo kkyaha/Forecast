@@ -1,0 +1,71 @@
+Using cpu
+
+Training | Horizon=2 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4479
+Baseline Test MSE: 0.6943
+Student Test MSE:  0.7443
+
+Training | Horizon=3 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4458
+Baseline Test MSE: 1.5198
+Student Test MSE:  1.2870
+
+Training | Horizon=4 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4542
+Baseline Test MSE: 2.5526
+Student Test MSE:  2.0479
+
+Training | Horizon=5 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4516
+Baseline Test MSE: 3.5365
+Student Test MSE:  3.0359
+
+Training | Horizon=6 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4453
+Baseline Test MSE: 4.3719
+Student Test MSE:  3.9307
+
+Training | Horizon=7 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4573
+Baseline Test MSE: 4.9760
+Student Test MSE:  4.7771
+
+Training | Horizon=8 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4562
+Baseline Test MSE: 5.2880
+Student Test MSE:  5.0052
+
+Training | Horizon=9 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4589
+Baseline Test MSE: 5.5932
+Student Test MSE:  5.1766
+
+Training | Horizon=10 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4469
+Baseline Test MSE: 4.9651
+Student Test MSE:  4.5422
+
+Training | Horizon=11 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4365
+Baseline Test MSE: 4.0057
+Student Test MSE:  3.3552
+
+Training | Horizon=12 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4380
+Baseline Test MSE: 3.1568
+Student Test MSE:  2.6109
+
+Training | Horizon=13 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4359
+Baseline Test MSE: 2.7406
+Student Test MSE:  2.3344
+
+Training | Horizon=14 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4401
+Baseline Test MSE: 2.3135
+Student Test MSE:  2.0281
+
+Training | Horizon=15 Alpha=0.0 Epochs=50 Temp=4 Use_PH=True Delta=0.130033 Lambda=0.647096
+Teacher Test MSE:  0.4469
+Baseline Test MSE: 2.1323
+Student Test MSE:  1.8453

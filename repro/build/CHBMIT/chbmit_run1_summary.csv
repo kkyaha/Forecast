@@ -1,0 +1,4 @@
+run,patient,baseline_auc,student_auc,n_trials_baseline,n_trials_student,source
+1,1,0.9173,0.9068,9,9,repro/docs/EXPERIMENT_LOG.md (Lan chay 6-7)
+1,3,0.4276,0.7253,3,3,repro/docs/EXPERIMENT_LOG.md (Lan chay 6-7)
+1,5,0.1963,0.3901,3,3,repro/docs/EXPERIMENT_LOG.md (Lan chay 6-7)

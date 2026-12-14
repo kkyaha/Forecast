@@ -112,10 +112,12 @@ def train_student_model(student_horizon, alpha, num_bins,
                         val_size, test_size, epochs,
                         temperature, lookback_window, batch_size,
                         patience=5, seed=42, arch='rnn', external_data=None,
-                        teacher_epochs=None, return_preds=False, label_smoothing=0.0):
+                        teacher_epochs=None, return_preds=False, label_smoothing=0.0,
+                        return_models=False):
     # teacher_epochs: train the teacher for a different number of epochs than baseline/student
     #   (None = same as `epochs`, the author's behaviour). Used to deliberately weaken the teacher.
     # return_preds: also return test-set predictions/targets (bin indices) of all three models.
+    # return_models: also return the trained teacher/baseline/student modules (used by xai_exp.py).
     # label_smoothing: label smoothing for the *baseline's* training loss only (0 = author's behaviour).
     #   Used to test whether FGL's gain is a soft-label regularisation effect.
     torch.manual_seed(seed)
@@ -288,6 +290,8 @@ def train_student_model(student_horizon, alpha, num_bins,
     out = {"teacher": Tmse, "baseline": Bmse, "student": Smse}
     if return_preds:
         out["preds"] = preds
+    if return_models:
+        out["models"] = {"teacher": teacher, "baseline": baseline, "student": student}
     return out
 
 # … rest of your __main__ unchanged …

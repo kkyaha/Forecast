@@ -59,3 +59,35 @@ chbmit_gru_results.zip
 # Kết quả thí nghiệm đổi lõi LSTM/GRU trên CHB-MIT (CSV + log nhỏ) - giữ trong git
 !repro/build/CHBMIT/results_core_swap/
 !repro/build/CHBMIT/results_core_swap/*.csv
+
+# Bài tập tuần, dữ liệu bài tập và PDF bài báo: chỉ giữ ở máy, không thuộc code FGL
+data/
+docs/*.pdf
+
+# ---- GitHub chỉ giữ code và file kết quả ----
+# Tài liệu, báo cáo, slide, ghi chú: chỉ giữ ở máy
+repro/docs/
+CLAUDE.md
+/*.pdf
+/*.pptx
+
+# Kết quả Mackey-Glass (file nhỏ) và dữ liệu đầu vào để chạy lại / vẽ lại hình
+!repro/build/mackey_glass/data.pkl
+!repro/build/mackey_glass/seed_sweep_results.csv
+!repro/build/mackey_glass/seed_sweep_lstm_gru.csv
+!repro/build/mackey_glass/results/
+!repro/build/mackey_glass/results/*.csv
+!repro/build/mackey_glass/results/*.npz
+!repro/build/mackey_glass/results/xai/
+!repro/build/mackey_glass/results/xai/*.npz
+# log quét horizon dùng để vẽ hình; các log khác trong build/logs không cần
+!repro/build/logs/
+repro/build/logs/*
+!repro/build/logs/drift_exp_full.log
+
+# Kết quả CHB-MIT chạy theo mã gốc (CSV nhỏ dùng để vẽ hình)
+!repro/build/CHBMIT/chbmit_run1_detection.csv
+!repro/build/CHBMIT/chbmit_run1_summary.csv
+!repro/build/CHBMIT/paper_published_auc.csv
+# log huấn luyện XAI là log quá trình, không giữ
+repro/build/mackey_glass/results/xai/*.log
